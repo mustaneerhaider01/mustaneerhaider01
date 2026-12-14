@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:58a6ff&height=200&section=header&text=Hi%2C%20I'm%20Mustaneer%20Haider&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI-Native%20Full-Stack%20Engineer&descAlignY=56&descSize=18" width="100%" alt="Header" />
+<a href="https://mustaneerhaider.vercel.app"><img src="assets/header.svg" width="100%" alt="Mustaneer Haider, AI-Native Full-Stack Engineer" /></a>
 
 <p align="center">
   <a href="https://mustaneerhaider.vercel.app"><img src="https://img.shields.io/badge/Portfolio-58A6FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
@@ -7,14 +7,29 @@
   <img src="https://komarev.com/ghpvc/?username=mustaneerhaider01&style=for-the-badge&color=58a6ff&label=Profile+views" alt="Profile views" />
 </p>
 
-## 👨‍💻 About me
+## ⚡ About me
 
-- 🔭 **AI Product Engineer** at **TechEmulsion**, building AI features and internal tools
-- 🚀 I build and launch **full-stack web apps, mobile apps and AI agents** for startups and growing teams, from idea to launch
-- 🤖 Into **agents, RAG and LLM integrations**: Claude, OpenAI, LangGraph, MCP
-- ⚡ AI is part of how I build: I use **Claude Code** for planning, implementation, tests and reviews, and every change is still read and owned by me
-- 🧭 Previously: Full Stack Engineer at Productbox · MERN Stack Developer at AppTex · Frontend Developer at Net Connect Telecom
-- 📍 Peshawar, Pakistan · 💬 Open to new projects: [book a call](https://calendly.com/mustaneerhaiderdev/30min)
+> **I ship.** Web, mobile and AI products, from a blank repo to production.
+
+```console
+~ $ whoami
+mustaneer · AI-native full-stack engineer · Peshawar, PK
+
+~ $ ls ./what-i-build
+web-apps/        →  database to pixel-perfect UI, payments and auth built in
+mobile-apps/     →  React Native + Expo, one codebase on iOS and Android
+ai-agents/       →  agents that take real actions, with a human in the loop
+rag/             →  answers from your own docs, with sources you can check
+llm-features/    →  Claude and OpenAI in your product: fast, safe, affordable
+
+~ $ cat how-i-work.md
+- Claude Code is my pair programmer. Every line it writes is still mine to own.
+- Small PRs, shipped often. Tested, measured, then the next one.
+- If it isn't in production, it isn't done.
+
+~ $ ./status
+🟢 open to new projects  →  https://mustaneerhaider.vercel.app
+```
 
 ## 🛠️ Tech stack
 
@@ -110,5 +125,3 @@
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=mustaneerhaider01&disable_animations=true&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,100:1a1b27&height=120&section=footer" width="100%" alt="Footer" />
