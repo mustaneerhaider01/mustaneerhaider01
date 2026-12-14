@@ -1,4 +1,4 @@
-<a href="https://mustaneerhaider.vercel.app"><img src="assets/header.svg" width="100%" alt="Mustaneer Haider, AI-Native Full-Stack Engineer" /></a>
+<a href="https://mustaneerhaider.vercel.app"><img src="assets/header.svg?v=warm" width="100%" alt="Mustaneer Haider, AI-Native Full-Stack Engineer" /></a>
 
 <p align="center">
   <a href="https://mustaneerhaider.vercel.app"><img src="https://img.shields.io/badge/Portfolio-FE8019?style=for-the-badge&logo=googlechrome&logoColor=1d2021" alt="Portfolio" /></a>
@@ -9,7 +9,7 @@
 
 ## ⚡ About me
 
-<a href="https://mustaneerhaider.vercel.app"><img src="assets/about.svg" width="100%" alt="Terminal running neofetch: Mustaneer Haider, AI-Native Full-Stack Engineer in Peshawar, Pakistan. Builds web apps, mobile apps, AI agents, RAG and LLM features. Open to new projects." /></a>
+<a href="https://mustaneerhaider.vercel.app"><img src="assets/about.svg?v=warm" width="100%" alt="Terminal running neofetch: Mustaneer Haider, AI-Native Full-Stack Engineer in Peshawar, Pakistan. Builds web apps, mobile apps, AI agents, RAG and LLM features. Open to new projects." /></a>
 
 ## 🛠️ Tech stack
 
