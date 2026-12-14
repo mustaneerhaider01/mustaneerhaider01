@@ -1,10 +1,6 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:58a6ff&height=200&section=header&text=Hi%2C%20I'm%20Mustaneer%20Haider&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI-Native%20Full-Stack%20Engineer&descAlignY=56&descSize=18" width="100%" alt="Header" />
 
 <p align="center">
-  <a href="https://mustaneerhaider.vercel.app"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=620&lines=AI-Native%20Full-Stack%20Engineer;I%20build%20web%20apps%2C%20mobile%20apps%20and%20AI%20agents;Claude%2C%20LangGraph%2C%20RAG%2C%20Next.js;Open%20to%20new%20projects" alt="Typing intro" /></a>
-</p>
-
-<p align="center">
   <a href="https://mustaneerhaider.vercel.app"><img src="https://img.shields.io/badge/Portfolio-58A6FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/mustaneer-haider-a58a94209/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxyZWN0IHg9IjMiIHk9IjkiIHdpZHRoPSI0IiBoZWlnaHQ9IjEyIi8+PGNpcmNsZSBjeD0iNSIgY3k9IjUiIHI9IjIuMiIvPjxwYXRoIGQ9Ik0xMCA5aDMuOHYxLjdjLjYtMSAxLjktMiAzLjktMiAzLjYgMCA0LjMgMi4zIDQuMyA1LjRWMjFoLTR2LTYuMWMwLTEuNSAwLTMuMy0yLjEtMy4zcy0yLjQgMS42LTIuNCAzLjJWMjFoLTR6Ii8+PC9zdmc+" alt="LinkedIn" /></a>
   <a href="https://calendly.com/mustaneerhaiderdev/30min"><img src="https://img.shields.io/badge/Book_a_call-006BFF?style=for-the-badge&logo=calendly&logoColor=white" alt="Book a call" /></a>
