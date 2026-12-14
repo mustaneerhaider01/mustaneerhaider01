@@ -1,10 +1,10 @@
 <a href="https://mustaneerhaider.vercel.app"><img src="assets/header.svg" width="100%" alt="Mustaneer Haider, AI-Native Full-Stack Engineer" /></a>
 
 <p align="center">
-  <a href="https://mustaneerhaider.vercel.app"><img src="https://img.shields.io/badge/Portfolio-58A6FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://mustaneerhaider.vercel.app"><img src="https://img.shields.io/badge/Portfolio-FE8019?style=for-the-badge&logo=googlechrome&logoColor=1d2021" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/mustaneer-haider-a58a94209/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxyZWN0IHg9IjMiIHk9IjkiIHdpZHRoPSI0IiBoZWlnaHQ9IjEyIi8+PGNpcmNsZSBjeD0iNSIgY3k9IjUiIHI9IjIuMiIvPjxwYXRoIGQ9Ik0xMCA5aDMuOHYxLjdjLjYtMSAxLjktMiAzLjktMiAzLjYgMCA0LjMgMi4zIDQuMyA1LjRWMjFoLTR2LTYuMWMwLTEuNSAwLTMuMy0yLjEtMy4zcy0yLjQgMS42LTIuNCAzLjJWMjFoLTR6Ii8+PC9zdmc+" alt="LinkedIn" /></a>
-  <a href="https://calendly.com/mustaneerhaiderdev/30min"><img src="https://img.shields.io/badge/Book_a_call-006BFF?style=for-the-badge&logo=calendly&logoColor=white" alt="Book a call" /></a>
-  <img src="https://komarev.com/ghpvc/?username=mustaneerhaider01&style=for-the-badge&color=58a6ff&label=Profile+views" alt="Profile views" />
+  <a href="https://calendly.com/mustaneerhaiderdev/30min"><img src="https://img.shields.io/badge/Book_a_call-FABD2F?style=for-the-badge&logo=calendly&logoColor=1d2021" alt="Book a call" /></a>
+  <img src="https://komarev.com/ghpvc/?username=mustaneerhaider01&style=for-the-badge&color=fe8019&label=Profile+views" alt="Profile views" />
 </p>
 
 ## ⚡ About me
@@ -98,10 +98,10 @@
 ## 📊 GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=mustaneerhaider01&show_icons=true&disable_animations=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mustaneerhaider01&layout=compact&langs_count=8&disable_animations=true&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=mustaneerhaider01&show_icons=true&disable_animations=true&bg_color=1b1d1e&title_color=fe8019&text_color=ebdbb2&icon_color=fabd2f&ring_color=fe8019&hide_border=true&rank_icon=github" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mustaneerhaider01&layout=compact&langs_count=8&disable_animations=true&bg_color=1b1d1e&title_color=fe8019&text_color=ebdbb2&icon_color=fabd2f&ring_color=fe8019&hide_border=true" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=mustaneerhaider01&disable_animations=true&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=mustaneerhaider01&disable_animations=true&background=1b1d1e&ring=fe8019&fire=fe8019&currStreakNum=fabd2f&sideNums=fabd2f&currStreakLabel=fe8019&sideLabels=ebdbb2&dates=a89984&stroke=3c3836&hide_border=true" alt="GitHub streak" />
 </p>
