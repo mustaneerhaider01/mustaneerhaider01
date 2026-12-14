@@ -31,21 +31,6 @@ const mustaneer = {
 
 <img src="assets/stack.svg" width="100%" alt="Tech stack: generative and agentic AI, RAG, frontend and mobile, full-stack and APIs, databases and deployment, automation and authentication." />
 
-## Featured work
-
-<table>
-  <tr>
-    <td width="50%"><a href="https://mustaneerhaider.vercel.app/projects/techemulsion-crm"><img src="assets/work/techemulsion-crm.svg" alt="TechEmulsion CRM case study" /></a></td>
-    <td width="50%"><a href="https://mustaneerhaider.vercel.app/projects/expedientvms"><img src="assets/work/expedientvms.svg" alt="ExpedientVMS case study" /></a></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://mustaneerhaider.vercel.app/projects/lingo"><img src="assets/work/lingo.svg" alt="Lingo case study" /></a></td>
-    <td width="50%"><a href="https://mustaneerhaider.vercel.app/projects/uber-eats-clone"><img src="assets/work/uber-eats-clone.svg" alt="Uber Eats clone case study" /></a></td>
-  </tr>
-</table>
-
-<p align="center"><a href="https://mustaneerhaider.vercel.app/#work">See all case studies →</a></p>
-
 ## GitHub activity
 
 <img src="assets/stats.svg" width="100%" alt="GitHub stats: contributions, streaks, pull requests, repositories and top languages." />

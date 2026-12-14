@@ -2,9 +2,8 @@
 //   banner.svg  headline and role from the portfolio's Sanity content, with an animated agent run
 //   stack.svg   every Skill from Sanity, with its logo, grouped like the site's "Tools & skills"
 //   stats.svg   contributions, streaks, PRs, stars and top languages from the GitHub API
-//   work/*.svg  a card per featured case study: title, summary and its tech logos
 //
-// Usage: GITHUB_TOKEN=… node scripts/build.mjs [banner] [stack] [stats] [work]   (no names = all)
+// Usage: GITHUB_TOKEN=… node scripts/build.mjs [banner] [stack] [stats]   (no names = all)
 // No dependencies: Node 20+ only.
 
 import { readFile, writeFile, mkdir } from "node:fs/promises";
@@ -429,53 +428,14 @@ async function stats() {
   return svg(W, H, css, body, `GitHub activity for ${LOGIN}: ${total} contributions, current streak ${current} days`);
 }
 
-// ---------------------------------------------------------------- featured work
-
-// One card per featured case study (assets/work/<slug>.svg), each linked from the README.
-const FEATURED = ["techemulsion-crm", "expedientvms", "lingo", "uber-eats-clone"];
-
-async function logoData(url, kind) {
-  const text = await (await fetch(url)).text();
-  // currentColor has nothing to inherit inside <image>, so give it the colour the site would.
-  return `data:image/svg+xml;base64,${b64(text.replaceAll("currentColor", kind === "technique" ? C.ember : C.paper))}`;
-}
-
-async function work() {
-  const projects = await sanity(
-    `*[_type=="project" && slug.current in $slugs]{title, "slug": slug.current, summary,
-      "tech": technologies[]->{title, kind, "logo": image.asset->url}}`.replace("$slugs", JSON.stringify(FEATURED)),
-  );
-  await mkdir(new URL("work/", OUT), { recursive: true });
-  for (const p of projects) {
-    const w = 640;
-    const h = 300;
-    const summary = wrapChars((p.summary ?? "").replace(/\s+/g, " "), 66);
-    const lines = summary.slice(0, 3);
-    if (summary.length > 3) lines[2] = lines[2].replace(/[\s,.;:]*\S*$/, "…");
-    const tech = (p.tech ?? []).filter((t) => t?.logo && t.kind !== "technique").slice(0, 7);
-    const logos = await Promise.all(tech.map((t) => logoData(t.logo, t.kind)));
-    const titleSize = p.title.length > 22 ? 30 : 36;
-    const body = `${backdrop(w, h, { glowX: 160, glowY: -40, glowR: 360 })}
-  <line x1="32" y1="45" x2="56" y2="45" stroke="${C.ember}" stroke-width="2"/>
-  <text class="m" x="68" y="50" font-size="13" fill="${C.mist}" letter-spacing="3">CASE STUDY</text>
-  <text class="h" x="32" y="104" font-size="${titleSize}" fill="${C.paper}" letter-spacing="-0.6">${esc(p.title)}</text>
-  ${lines.map((l, i) => `<text class="t" x="32" y="${142 + i * 24}" font-size="15.5" fill="${C.mist}">${esc(l)}</text>`).join("\n  ")}
-  ${logos.map((d, i) => `<g><rect x="${32 + i * 46}" y="${h - 70}" width="38" height="38" rx="10" fill="${C.ink3}" stroke="${C.line}"/><image href="${d}" x="${41 + i * 46}" y="${h - 61}" width="20" height="20"><title>${esc(tech[i].title)}</title></image></g>`).join("")}
-  <text class="m" x="${w - 32}" y="${h - 45}" font-size="14" fill="${C.ember}" text-anchor="end">Read case study →</text>`;
-    await writeFile(new URL(`work/${p.slug}.svg`, OUT), svg(w, h, "", body, `${p.title}: ${p.summary ?? ""}`));
-    console.log(`assets/work/${p.slug}.svg`);
-  }
-}
-
 // ---------------------------------------------------------------- main
 
-const builders = { banner, stack, stats, work };
+const builders = { banner, stack, stats };
 const wanted = process.argv.slice(2).length ? process.argv.slice(2) : Object.keys(builders);
 await mkdir(OUT, { recursive: true });
 for (const name of wanted) {
   if (!builders[name]) throw new Error(`Unknown image: ${name}`);
   const out = await builders[name]();
-  if (out === undefined) continue; // wrote its own files
   await writeFile(new URL(`${name}.svg`, OUT), out);
   console.log(`assets/${name}.svg  ${(out.length / 1024).toFixed(0)} KB`);
 }
