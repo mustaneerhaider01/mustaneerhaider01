@@ -1,4 +1,4 @@
-# Rebuilds the README's images every day: banner, tech stack and featured work from the
+# Rebuilds the README's images every day: banner and tech stack from the
 # portfolio (so Sanity edits show up here too), stats from the GitHub API, and the
 # contribution snake. Commits only when something changed.
 name: Update profile images
@@ -28,7 +28,7 @@ jobs:
         with:
           node-version: 24
 
-      - name: Build banner, stack, stats and work cards
+      - name: Build banner, stack and stats
         run: node scripts/build.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
