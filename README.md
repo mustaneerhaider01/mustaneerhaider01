@@ -50,12 +50,6 @@ const mustaneer = {
 
 <img src="assets/stats.svg" width="100%" alt="GitHub stats: contributions, streaks, pull requests, repositories and top languages." />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/snake-light.svg" />
-  <img src="assets/snake-dark.svg" width="100%" alt="A snake eating the contribution graph." />
-</picture>
-
 ---
 
 <p align="center">
