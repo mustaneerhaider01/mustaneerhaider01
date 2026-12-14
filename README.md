@@ -9,27 +9,7 @@
 
 ## ⚡ About me
 
-> **I ship.** Web, mobile and AI products, from a blank repo to production.
-
-```console
-~ $ whoami
-mustaneer · AI-native full-stack engineer · Peshawar, PK
-
-~ $ ls ./what-i-build
-web-apps/        →  database to pixel-perfect UI, payments and auth built in
-mobile-apps/     →  React Native + Expo, one codebase on iOS and Android
-ai-agents/       →  agents that take real actions, with a human in the loop
-rag/             →  answers from your own docs, with sources you can check
-llm-features/    →  Claude and OpenAI in your product: fast, safe, affordable
-
-~ $ cat how-i-work.md
-- Claude Code is my pair programmer. Every line it writes is still mine to own.
-- Small PRs, shipped often. Tested, measured, then the next one.
-- If it isn't in production, it isn't done.
-
-~ $ ./status
-🟢 open to new projects  →  https://mustaneerhaider.vercel.app
-```
+<a href="https://mustaneerhaider.vercel.app"><img src="assets/about.svg" width="100%" alt="Terminal running neofetch: Mustaneer Haider, AI-Native Full-Stack Engineer in Peshawar, Pakistan. Builds web apps, mobile apps, AI agents, RAG and LLM features. Open to new projects." /></a>
 
 ## 🛠️ Tech stack
 
